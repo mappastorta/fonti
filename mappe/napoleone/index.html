@@ -120,9 +120,9 @@ ul.links{padding-left:1.1rem;margin:0}ul.links li{margin:0 0 6px}
 </div>
 
 <h2>Come leggere la mappa</h2>
-<p>Una <b>voce</b> è una riga della lista dei dipinti portati dall'Italia in Francia tra il 1796 e il 1814: un quadro intero o un pezzo di una pala. Tutti i numeri sono contati da questa pagina, riga per riga, sul nostro censimento delle 506 voci.</p>
+<p>Una <b>voce</b> è una riga della lista dei dipinti portati dall'Italia in Francia tra il 1796 e il 1814: un quadro intero o un pezzo di una pala. Tutti i numeri sono contati da questa pagina, riga per riga, sul mio censimento delle 506 voci.</p>
 <p>Le linee vanno in linea d'aria dalla città di partenza al posto dove la voce è oggi: non sono la strada del viaggio. Le voci perse, distrutte o non rintracciate non hanno una linea.</p>
-<p>Per 26 voci in Francia il censimento dice solo «Louvre, non esposto», senza città: le contiamo a Parigi. Due voci oggi sono divise in due posti (Foligno e Parigi, Savona e Tolone): hanno una linea per ogni posto.</p>
+<p>Per 26 voci in Francia il censimento dice solo «Louvre, non esposto», senza città: le conto a Parigi. Due voci oggi sono divise in due posti (Foligno e Parigi, Savona e Tolone): hanno una linea per ogni posto.</p>
 <ul class="links">
 <li><a href="../../l03-napoleone/lista.html">La lista completa delle 506 voci, con ricerca</a></li>
 <li><a href="../../l03-napoleone/index.html">Le fonti del video, numerate</a></li>
@@ -131,9 +131,9 @@ ul.links{padding-left:1.1rem;margin:0}ul.links li{margin:0 0 6px}
 
 <h2>Licenza</h2>
 <div class="lic">
-<p>Questa mappa è nostra: potete usarla e condividerla, non a scopo commerciale, citando il canale. Licenza <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.it">Creative Commons BY-NC 4.0</a>. Da copiare così:</p>
+<p>Questa mappa è mia: potete usarla e condividerla, non a scopo commerciale, citando il canale. Licenza <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.it">Creative Commons BY-NC 4.0</a>. Da copiare così:</p>
 <p><code>Mappa: Mappa Storta (youtube.com/@mappastorta), CC BY-NC 4.0</code></p>
-<p class="mute">Non sono nostri, e restano alle loro condizioni: i confini, da <a href="https://www.naturalearthdata.com/">Natural Earth</a> (pubblico dominio); e la <a href="../../l03-napoleone/lista.html">lista completa</a> delle voci, che ha le sue condizioni scritte sulla sua pagina. Qui mostriamo solo conti, città e parole nostre.</p>
+<p class="mute">Non sono miei, e restano alle loro condizioni: i confini, da <a href="https://www.naturalearthdata.com/">Natural Earth</a> (pubblico dominio); e la <a href="../../l03-napoleone/lista.html">lista completa</a> delle voci, che ha le sue condizioni scritte sulla sua pagina. Qui mostro solo conti, città e parole mie.</p>
 </div>
 </main>
 <script>
@@ -282,7 +282,7 @@ function card(){
   if(sel==="Parigi")h+="<p class='note'>Comprese 26 voci che il censimento dà al Louvre, non esposte, senza città.</p>";
  }else{
   var t=M.tot;
-  h+="<h3>"+(view==="da"?"Da dove partirono":"Dove sono oggi")+"</h3><p class='sub'>"+(view==="da"?"31 città italiane nella lista. Il punto è grande quanto il numero di voci partite da lì.":"I posti dove abbiamo ritrovato le voci. Il punto è grande quanto il numero di voci che sono lì oggi.")+"</p>";
+  h+="<h3>"+(view==="da"?"Da dove partirono":"Dove sono oggi")+"</h3><p class='sub'>"+(view==="da"?"31 città italiane nella lista. Il punto è grande quanto il numero di voci partite da lì.":"I posti dove ho ritrovato le voci. Il punto è grande quanto il numero di voci che sono lì oggi.")+"</p>";
   h+="<ul class='rows'>";
   [["in Italia e in Vaticano",t.italia,"#2f6b4f"],["in Francia",t.francia,"#d8402a"],["in Francia, a pezzi",t.pezzi,"#e98a72"],["in altri paesi",t.estero,"#2b3f8c"],["perse o distrutte",t.perse+t.distrutte,"#6b645a"],["non rintracciate",t.ignote,"#bdb39d"]].forEach(function(k){h+="<li><span class='sq' style='background:"+k[2]+"'></span><span class='t'>"+k[0]+"</span><span class='n'>"+k[1]+"</span></li>";});
   h+="</ul><p class='note'>Toccate un punto sulla mappa, o una città nell'elenco.</p>";

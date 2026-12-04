@@ -11,7 +11,7 @@ Potete usarle, condividerle e modificarle, non a scopo commerciale, citando il c
 
 ## Che cosa la licenza non copre
 
-- **I dati di base**, che non sono nostri e restano liberi come sono: le immagini satellitari
+- **I dati di base**, che non sono miei e restano liberi come sono: le immagini satellitari
   NASA Blue Marble e i confini di Natural Earth sono di pubblico dominio.
 - **Gli altri strati di base**, che restano alle loro licenze e vanno citati anche loro quando
   riusate una mappa:
@@ -24,6 +24,6 @@ Potete usarle, condividerle e modificarle, non a scopo commerciale, citando il c
     rilievo lidar ARSO (Slovenia), CC BY 4.0; terreno SRTM e GMTED2010 (USGS), ETOPO1 (NOAA) (video 2).
 - **La lista dei quadri** usata dalla mappa interattiva resta alle condizioni scritte
   nella lista completa (`../l03-napoleone/lista.html`). La mappa interattiva mostra solo
-  conti, città e parole nostre, e nessun titolo o artista della lista.
+  conti, città e parole mie, e nessun titolo o artista della lista.
 - **Foto, dipinti e documenti** che compaiono nei video: non sono in questa cartella e non sono
   coperti da questa licenza.

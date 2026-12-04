@@ -22,9 +22,8 @@ Potete usarle, condividerle e modificarle, non a scopo commerciale, citando il c
   - Copernicus DEM GLO-30 © DLR e.V. 2010-2014 e © Airbus Defence and Space GmbH 2014-2018,
     fornito da COPERNICUS (UE ed ESA); TINITALY 1.1, Tarquini S. et al. (2023), INGV, CC BY 4.0;
     rilievo lidar ARSO (Slovenia), CC BY 4.0; terreno SRTM e GMTED2010 (USGS), ETOPO1 (NOAA) (video 2).
-- **La lista dei quadri** usata dalla mappa interattiva: titoli, artisti e luoghi di partenza vengono
-  dalla trascrizione di Wikipedia in francese, licenza CC BY-SA 4.0, e restano alle condizioni scritte
-  nella lista completa (`../l03-napoleone/lista.html`). Per questo la mappa interattiva mostra solo
+- **La lista dei quadri** usata dalla mappa interattiva resta alle condizioni scritte
+  nella lista completa (`../l03-napoleone/lista.html`). La mappa interattiva mostra solo
   conti, città e parole nostre, e nessun titolo o artista della lista.
 - **Foto, dipinti e documenti** che compaiono nei video: non sono in questa cartella e non sono
   coperti da questa licenza.

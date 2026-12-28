@@ -8027,8 +8027,10 @@ window.addEventListener('resize',function(){if(ora)mappa(ora)});
 $('altro').onclick=function(){q.value='';q.focus();q.scrollIntoView({block:'center'})};
 /* copia sul nostro sito per chi arriva da «cerca il tuo comune» (28 dic): ha già cercato, quindi niente seconda ricerca, il suo comune nel titolo e il bottone va dritto alla cassa. Su Gumroad non fa niente: lì la pagina sta in un riquadro e Safari non le dice da dove arrivi */
 if(window.NOSTRA){(function(){var u=new URLSearchParams(location.search),n=u.get('comune'),p=u.get('pr'),c=C.filter(function(x){return x.n===n&&x.p[0]===p})[0],s=(u.get('utm_source')||'sito').replace(/[^\w-]/g,'').slice(0,40),m='utm_source='+s+'&utm_medium=cerca-comune&utm_campaign=';
+ function conta(e){try{if(location.hostname.slice(-10)!=='.github.io')return;var w='https://49-13-165-153.sslip.io/c?e='+e+'&s='+s;if(!(navigator.sendBeacon&&navigator.sendBeacon(w)))(new Image).src=w}catch(x){}}
+ conta('atlante');
  $('an').textContent=c?c.n+' dal 643 al 1861:':'Il 1454 l’hai visto:';$('cerca').style.display='none';$('arr').style.display='block';document.querySelector('section.wl').style.paddingTop='12px';
- [].forEach.call(document.querySelectorAll('[data-gumroad-action="buy"]'),function(b){b.onclick=function(){location.href='https://mappastorta.gumroad.com/l/le-italie?wanted=true&'+m+'atlante'}});
+ [].forEach.call(document.querySelectorAll('[data-gumroad-action="buy"]'),function(b){b.onclick=function(){conta('cassa');location.href='https://mappastorta.gumroad.com/l/le-italie?wanted=true&'+m+'atlante'}});
  [].forEach.call(document.querySelectorAll('a[href="https://mappastorta.gumroad.com/l/anteprima-le-italie"]'),function(a){a.href='https://mappastorta.gumroad.com/l/anteprima-le-italie?'+m+'anteprima'})})()}
 /* a discount code in the link: Gumroad writes price and original-price (both without VAT); same share off the price with Italian VAT */
 (function(){function num(id){var t=$(id).textContent.replace(/[^\d.,]/g,'').replace(/[.,](?=\d{3}(\D|$))/g,'').replace(',','.');return parseFloat(t)}
